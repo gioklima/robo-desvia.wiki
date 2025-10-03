@@ -11,12 +11,10 @@ Este robô utiliza **motores DC** e **chaves fim de curso** (limit switches) par
 
 ---
 
-## 📂 Estrutura da Wiki
-- [⚙️ Funcionamento](./Funcionamento) – Explicação do circuito e lógica de desvio.  
-- [🔌 Montagem](./Montagem) – Passo a passo de como montar o robô.  
-- [📐 Esquema Elétrico](./Esquema) – Diagramas e ligações.  
-- [🚀 Melhorias Futuras](./Melhorias) – Ideias de expansão do projeto.  
-- [📖 README Principal](../blob/main/README.md) – Página inicial do repositório.  
+## 📂 Estrutura do projeto
+- [⚙️ Aula 01 - início.
+- [🔌 Aula 02 - desenvolvimento.
+- [🚀 Aula 01 - finalização.
 
 ---
 
