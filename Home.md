@@ -21,15 +21,9 @@ Este robô utiliza **motores DC** e **chaves fim de curso** (limit switches) par
 ## 🎯 Objetivo
 Criar um robô **simples, barato e funcional**, que sirva como primeiro passo no aprendizado de robótica e inspire melhorias com microcontroladores, sensores e novas tecnologias.
 
----
 
-## 📷 Demonstração
-*(Adicione aqui fotos, GIFs ou vídeos do robô em funcionamento)*
-
----
-
-## 👩‍💻 Autor
-Desenvolvido por [Giovanna Lima] • 2025  
+## 👩‍💻 Autor da Wiki
+Desenvolvido por Giovanna Lima • 2025  
 
 ---
 
