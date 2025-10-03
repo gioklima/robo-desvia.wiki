@@ -6,7 +6,7 @@ Aqui você encontrará informações detalhadas sobre o funcionamento, montagem,
 ---
 
 ## 📌 Sobre o Projeto
-Este robô utiliza **motores DC** e **chaves fim de curso** (limit switches) para detectar obstáculos e desviar deles de forma autônoma, sem precisar de sensores complexos.  
+Este robô utiliza **motores DC** e **chaves fim de curso** para detectar obstáculos e desviar deles de forma autônoma, sem precisar de sensores complexos.  
 É um projeto ideal para quem está iniciando em **eletrônica, robótica e programação**.
 
 ---
@@ -14,7 +14,7 @@ Este robô utiliza **motores DC** e **chaves fim de curso** (limit switches) par
 ## 📂 Estrutura do projeto
 - [⚙️ Aula 01 - início.
 - [🔌 Aula 02 - desenvolvimento.
-- [🚀 Aula 01 - finalização.
+- [🚀 Aula 03 - finalização.
 
 ---
 
