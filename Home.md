@@ -36,6 +36,5 @@ Desenvolvido por [Giovanna Lima] • 2025
 <div align="center">
 
 🔗 Voltar para o [README principal](../blob/main/README.md)  
-📚 Explore a [Wiki completa](../../wiki)  
 
 </div>
