@@ -1,5 +1,5 @@
 
-<img width="725" height="453" alt="t725" src="https://github.com/user-attachments/assets/f73415be-3f48-4618-9d93-98ef6a8cf8c6" />
+<img width="1440" height="642" alt="robo BUG, VER 2 0 (2)" src="https://github.com/user-attachments/assets/e03336aa-cbc7-4344-ac6f-b1246e8b0433" />
 
 ## LINK DO CIRTUITO
 https://www.tinkercad.com/things/5bA203HcQIL-robo-bug-ver-20
